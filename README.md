@@ -1,5 +1,13 @@
 # 💫 About Me:
-I am a final year btech student  in information technology<br>I have done a project in the disaster management and service management domains<br>I am done with DSA in C++<br>I know Python <br>I have proficiency in SQL and oops
+I am a final-year B.Tech Information Technology student with a strong foundation in Data Structures and Algorithms using C++, Python, SQL, and Object-Oriented Programming.<br><br>
+
+I have worked on projects in disaster management and service management domains, including a GLOF Early Warning System using machine learning and a Water Can Management System for order and delivery tracking.<br><br>
+
+I am skilled in problem-solving, database management, and developing practical software solutions.<br><br>
+
+Along with technical skills, I have experience in leadership roles, event management, and team coordination through various college activities and responsibilities.<br><br>
+
+I am looking for opportunities where I can apply my technical knowledge, improve my skills, and gain real-world industry experience.
 
 
 ## 🌐 Socials:
